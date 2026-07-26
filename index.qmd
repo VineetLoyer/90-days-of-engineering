@@ -1,0 +1,27 @@
+---
+title: "90 Days of Engineering"
+subtitle: "26 July 2026 – 17 September 2026"
+---
+
+A public record of 90 days of focused software-engineering growth.
+
+This site documents progress across:
+
+- Data structures and algorithms
+- High-level system design
+- Low-level design
+- Backend engineering
+- Testing and reliability
+- Technical writing
+- Interview preparation
+- Career execution
+
+The purpose is not to maintain a perfect contribution streak. The purpose is to consistently create evidence of becoming a stronger software engineer.
+
+## Browse
+
+| Section | What you'll find |
+| ------- | ---------------- |
+| [Weekly](weekly/index.qmd) | Week-by-week reviews and results |
+| [Roadmap](roadmap/index.qmd) | DSA, HLD, LLD, and backend plans |
+| [Templates](templates/index.qmd) | Daily and weekly logging templates |

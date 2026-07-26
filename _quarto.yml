@@ -1,0 +1,115 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "90 Days of Engineering"
+  description: "A public record of 90 days of focused software-engineering growth."
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Weekly
+        menu:
+          - href: weekly/index.qmd
+            text: Overview
+          - href: weekly/week-01.md
+            text: Week 01
+          - href: weekly/week-02.md
+            text: Week 02
+          - href: weekly/week-03.md
+            text: Week 03
+          - href: weekly/week-04.md
+            text: Week 04
+          - href: weekly/week-05.md
+            text: Week 05
+          - href: weekly/week-06.md
+            text: Week 06
+          - href: weekly/week-07.md
+            text: Week 07
+          - href: weekly/week-08.md
+            text: Week 08
+          - href: weekly/week-09.md
+            text: Week 09
+          - href: weekly/week-10.md
+            text: Week 10
+          - href: weekly/week-11.md
+            text: Week 11
+          - href: weekly/week-12.md
+            text: Week 12
+      - text: Roadmap
+        menu:
+          - href: roadmap/index.qmd
+            text: Overview
+          - href: roadmap/dsa-roadmap.md
+            text: DSA
+          - href: roadmap/hld-roadmap.md
+            text: High-Level Design
+          - href: roadmap/lld-roadmap.md
+            text: Low-Level Design
+          - href: roadmap/backend-roadmap.md
+            text: Backend
+      - text: Templates
+        menu:
+          - href: templates/index.qmd
+            text: Overview
+          - href: templates/daily_template.md
+            text: Daily
+          - href: templates/weekly_template.md
+            text: Weekly
+  page-footer:
+    left: "26 July 2026 – 17 Sep 2026"
+    center: "90 Days of Engineering"
+    right:
+      - icon: github
+        href: https://github.com/VineetLoyer/90-days-of-engineering
+  sidebar:
+    - id: weekly
+      title: "Weekly logs"
+      style: "docked"
+      contents:
+        - weekly/index.qmd
+        - weekly/week-01.md
+        - weekly/week-02.md
+        - weekly/week-03.md
+        - weekly/week-04.md
+        - weekly/week-05.md
+        - weekly/week-06.md
+        - weekly/week-07.md
+        - weekly/week-08.md
+        - weekly/week-09.md
+        - weekly/week-10.md
+        - weekly/week-11.md
+        - weekly/week-12.md
+    - id: roadmap
+      title: "Roadmap"
+      style: "docked"
+      contents:
+        - roadmap/index.qmd
+        - roadmap/dsa-roadmap.md
+        - roadmap/hld-roadmap.md
+        - roadmap/lld-roadmap.md
+        - roadmap/backend-roadmap.md
+    - id: templates
+      title: "Templates"
+      style: "docked"
+      contents:
+        - templates/index.qmd
+        - templates/daily_template.md
+        - templates/weekly_template.md
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    code-copy: true
+    link-external-newwindow: true
+    smooth-scroll: true
+
+execute:
+  freeze: auto

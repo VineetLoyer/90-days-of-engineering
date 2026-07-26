@@ -1,0 +1,23 @@
+---
+title: "Weekly logs"
+subtitle: "Week-by-week reviews across the 90-day sprint"
+---
+
+Each week captures results, reflections, and next-week targets across DSA, design, backend work, writing, and career progress.
+
+| Week | Status |
+| ---- | ------ |
+| [Week 01](week-01.md) | Not started |
+| [Week 02](week-02.md) | Not started |
+| [Week 03](week-03.md) | Not started |
+| [Week 04](week-04.md) | Not started |
+| [Week 05](week-05.md) | Not started |
+| [Week 06](week-06.md) | Not started |
+| [Week 07](week-07.md) | Not started |
+| [Week 08](week-08.md) | Not started |
+| [Week 09](week-09.md) | Not started |
+| [Week 10](week-10.md) | Not started |
+| [Week 11](week-11.md) | Not started |
+| [Week 12](week-12.md) | Not started |
+
+Use the [weekly template](../templates/weekly_template.md) when filling a review.

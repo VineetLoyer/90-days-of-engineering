@@ -1,16 +1,23 @@
 # 90 Days of Engineering
 
-Accountability log for a 90-day engineering practice streak.
+*Duration: 26 July 2026 – 17 Sep 2026*
 
-## Structure
+A public accountability log of focused software-engineering growth, published as a [Quarto](https://quarto.org) website.
 
-- `logs/` — daily or weekly entries
-- `projects/` — work-in-progress notes and build artifacts
+**Site source:** edit `.qmd` / `.md` files in this repo, then render locally.
 
-## How to log
+```bash
+quarto preview   # live preview
+quarto render    # build to _site/
+```
 
-Each entry should capture:
+## Contents
 
-1. What I worked on
-2. What I learned
-3. What I'll do next
+- `weekly/` — week-by-week reviews
+- `roadmap/` — DSA, HLD, LLD, and backend plans
+- `templates/` — daily and weekly logging templates
+- `daily/` — daily notes (optional, by month)
+
+## Purpose
+
+Document progress across DSA, system design, backend engineering, writing, interview prep, and career execution — not a streak for its own sake, but consistent evidence of growth.

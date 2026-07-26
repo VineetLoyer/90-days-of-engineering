@@ -1,0 +1,13 @@
+---
+title: "Roadmap"
+subtitle: "Plans for the core practice tracks"
+---
+
+These roadmaps define what to cover over the 90 days. Update them as priorities shift.
+
+| Track | Page |
+| ----- | ---- |
+| Data structures & algorithms | [DSA roadmap](dsa-roadmap.md) |
+| High-level design | [HLD roadmap](hld-roadmap.md) |
+| Low-level design | [LLD roadmap](lld-roadmap.md) |
+| Backend engineering | [Backend roadmap](backend-roadmap.md) |

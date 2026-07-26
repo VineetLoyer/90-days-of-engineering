@@ -1,0 +1,11 @@
+---
+title: "Templates"
+subtitle: "Copy these when starting a new log entry"
+---
+
+| Template | Use for |
+| -------- | ------- |
+| [Daily template](daily_template.md) | End-of-day notes under `daily/` |
+| [Weekly template](weekly_template.md) | Week reviews under `weekly/` |
+
+Replace `{{PLACEHOLDERS}}` with real content; delete sections that do not apply that day or week.
